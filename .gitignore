@@ -1,0 +1,28 @@
+# Protected material: never commit game media, ROMs, dumps or captures.
+*.d64
+*.D64
+*.g64
+*.t64
+*.tap
+*.crt
+*.prg
+*.PRG
+*.vsf
+*.snap
+*.rom
+*.bin
+*.png
+*.jpg
+*.gif
+*.zip
+/local/
+/captures/
+/snapshots/
+VERSION.NFO
+# Tooling
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+/overzicht.csv
+/schermen/
